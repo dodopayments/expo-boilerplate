@@ -4,12 +4,19 @@ import express from "express";
 
 dotenv.config();
 
+const environment =
+  process.env.DODOPAYMENTS_ENVIRONMENT === "live_mode" ? "live_mode" : "test_mode";
+
 const client = new Dodopayments({
   bearerToken: process.env.DODOPAYMENTS_API_KEY,
-  environment: process.env.DODOPAYMENTS_ENVIRONMENT || "test_mode",
+  environment,
 });
 
 const app = express();
+
+app.get("/health", (_req, res) => {
+  res.json({ status: "ok" });
+});
 
 app.post("/checkout", async (req, res) => {
   console.log("Creating checkout session...");
