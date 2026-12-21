@@ -1,0 +1,25 @@
+version: 2
+updates:
+  # Demo backend in server/. The Expo app at the repo root has no
+  # version-update entry on purpose (upgrades need a device/simulator);
+  # GitHub security updates still cover it.
+  - package-ecosystem: "npm"
+    directory: "/server"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 2
+    groups:
+      dodo:
+        patterns:
+          - "dodopayments*"
+          - "@dodopayments/*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
