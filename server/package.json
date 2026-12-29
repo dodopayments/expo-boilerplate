@@ -8,7 +8,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "dodopayments": "^2.67.0",
+    "dodopayments": "^2.68.0",
     "dotenv": "^17.2.3",
     "express": "^5.1.0"
   },
