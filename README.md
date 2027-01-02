@@ -31,7 +31,7 @@ A minimal and production-ready React Native Expo boilerplate for integrating [Do
 
 Before you begin:
 
-- **Node.js** v18+
+- **Node.js** v22+
 - **Expo CLI** (`npm install -g expo-cli`)
 - **Dodo Payments Account** - [Sign up](https://dodopayments.com)
 
